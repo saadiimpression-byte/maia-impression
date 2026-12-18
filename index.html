@@ -18,14 +18,14 @@
 <meta property="og:image:alt" content="Maia Impression — كل مناسبة تستحق لمسة مميزة">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://maia-impression.toolvera.cv/og-image.png">
-<meta name="theme-color" content="#e75480">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23fff5f8' stroke='%23e75480' stroke-width='3'/%3E%3Cpath d='M32 46c-6-4-12-5-18-4V20c6-1 12 0 18 4 6-4 12-5 18-4v22c-6-1-12 0-18 4z' fill='%23f7a8c4' stroke='%23e75480' stroke-width='2'/%3E%3Cpath d='M32 46V24' stroke='%23e75480' stroke-width='2'/%3E%3Ccircle cx='32' cy='15' r='6' fill='%232bb3a3'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#17594f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23fdfbf5' stroke='%2317594f' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%23b8912f' stroke-width='1.4'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23124f47'%3EM%3C/text%3E%3C/svg%3E">
 <style>
 :root{
-  --pink:#e75480; --pink-dark:#c93a68; --pink-soft:#fdeef4; --pink-mid:#f7a8c4;
-  --gold:#c9a227; --gold-soft:#faf3dd; --turq:#1f9d8f; --turq-soft:#e6f6f3;
-  --ink:#3d2c35; --muted:#7a6470; --bg:#fffafc; --card:#ffffff; --line:#f3dbe4;
-  --shadow:0 10px 30px rgba(231,84,128,.13); --radius:20px;
+  --pink:#17594f; --pink-dark:#0f423a; --pink-soft:#eef4ec; --pink-mid:#b7cdb0;
+  --gold:#b8912f; --gold-soft:#faf3dd; --turq:#7d9b76; --turq-soft:#e6f6f3;
+  --ink:#22332c; --muted:#66766c; --bg:#fdfbf5; --card:#ffffff; --line:#e3e8d8;
+  --shadow:0 10px 30px rgba(23,89,79,.13); --radius:20px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -41,7 +41,7 @@ button{font-family:inherit;cursor:pointer}
 /* ---------- Header ---------- */
 header{
   position:sticky;top:0;z-index:50;
-  background:rgba(255,250,252,.92);backdrop-filter:blur(10px);
+  background:rgba(253,251,245,.92);backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);
 }
 .header-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0}
@@ -49,7 +49,7 @@ header{
 .brand svg{width:48px;height:48px;flex:none}
 .brand-name{font-size:1.28rem;font-weight:800;line-height:1.15}
 .brand-name .maia{color:var(--pink)}
-.brand-name .imp{color:var(--turq)}
+.brand-name .imp{color:var(--gold)}
 .brand-tag{font-size:.78rem;color:var(--muted);line-height:1.3}
 nav.main-nav{display:flex;gap:20px;font-weight:600;font-size:.98rem}
 nav.main-nav a:hover{color:var(--pink)}
@@ -72,10 +72,10 @@ nav.main-nav a:hover{color:var(--pink)}
 /* ---------- Hero ---------- */
 .hero{position:relative;padding:52px 0 44px;text-align:center;overflow:hidden}
 .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:0}
-.hero::before{width:340px;height:340px;background:radial-gradient(circle,#fbd3e1,transparent 68%);top:-130px;inset-inline-start:-90px}
-.hero::after{width:300px;height:300px;background:radial-gradient(circle,#d7f1ec,transparent 68%);bottom:-150px;inset-inline-end:-70px}
+.hero::before{width:340px;height:340px;background:radial-gradient(circle,#dfe9d8,transparent 68%);top:-130px;inset-inline-start:-90px}
+.hero::after{width:300px;height:300px;background:radial-gradient(circle,#e6efe0,transparent 68%);bottom:-150px;inset-inline-end:-70px}
 .hero .wrap{position:relative;z-index:1}
-.hero-logo{width:148px;height:148px;margin:0 auto 8px;filter:drop-shadow(0 12px 22px rgba(231,84,128,.22))}
+.hero-logo{width:148px;height:148px;margin:0 auto 8px;filter:drop-shadow(0 12px 22px rgba(23,89,79,.22))}
 .hero h1{font-size:clamp(1.9rem,5.4vw,3rem);font-weight:800;line-height:1.35}
 .hero h1 .accent{color:var(--pink)}
 .hero .cats{margin-top:10px;font-size:clamp(1.02rem,2.6vw,1.25rem);font-weight:700;color:var(--gold)}
@@ -83,7 +83,7 @@ nav.main-nav a:hover{color:var(--pink)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 26px}
 .chip{
   display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
-  border-radius:999px;padding:6px 15px;font-size:.92rem;font-weight:600;box-shadow:0 4px 14px rgba(231,84,128,.08);
+  border-radius:999px;padding:6px 15px;font-size:.92rem;font-weight:600;box-shadow:0 4px 14px rgba(23,89,79,.08);
 }
 .chip svg{width:16px;height:16px;color:var(--turq)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:13px;justify-content:center}
@@ -122,7 +122,7 @@ section{padding:44px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
 .card{
   background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 18px rgba(61,44,53,.05);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 18px rgba(34,51,44,.05);
   transition:transform .25s,box-shadow .25s;
 }
 .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
@@ -135,13 +135,13 @@ section{padding:44px 0}
   background:radial-gradient(circle at 82% 12%,rgba(255,255,255,.55),transparent 42%),
              radial-gradient(circle at 12% 92%,rgba(255,255,255,.4),transparent 45%);
 }
-.card-visual svg.icon{width:76px;height:76px;position:relative;z-index:1;filter:drop-shadow(0 8px 14px rgba(61,44,53,.18))}
-.v-pink{background:linear-gradient(140deg,#fbd3e1,#f7a8c4 60%,#ef7fa5)}
+.card-visual svg.icon{width:76px;height:76px;position:relative;z-index:1;filter:drop-shadow(0 8px 14px rgba(34,51,44,.18))}
+.v-pink{background:linear-gradient(140deg,#dfe9d8,#b7cdb0 60%,#5f8a6d)}
 .v-gold{background:linear-gradient(140deg,#f7ead0,#ecd28f 60%,#d9b64f)}
-.v-turq{background:linear-gradient(140deg,#d7f1ec,#9adcd2 60%,#57c2b4)}
-.v-rose{background:linear-gradient(140deg,#fdeef4,#f6c9d9 55%,#e8a2c0)}
+.v-turq{background:linear-gradient(140deg,#e6efe0,#bcd2b2 60%,#7d9b76)}
+.v-rose{background:linear-gradient(140deg,#eef4ec,#d3e0cb 55%,#9db894)}
 .v-sand{background:linear-gradient(140deg,#fdf6ec,#f3dfc2 60%,#e3c08d)}
-.v-mint{background:linear-gradient(140deg,#eefaf6,#cdeee4 60%,#9fd8c6)}
+.v-mint{background:linear-gradient(140deg,#eefaf6,#dde9d4 60%,#aec9a2)}
 .badge{
   position:absolute;top:12px;inset-inline-start:12px;z-index:2;
   background:var(--gold);color:#fff;font-size:.78rem;font-weight:800;
@@ -169,7 +169,7 @@ section{padding:44px 0}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:19px}
 .step{
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);
-  padding:26px 21px;text-align:center;box-shadow:0 5px 18px rgba(61,44,53,.05);position:relative;
+  padding:26px 21px;text-align:center;box-shadow:0 5px 18px rgba(34,51,44,.05);position:relative;
 }
 .step-num{
   width:46px;height:46px;margin:0 auto 13px;border-radius:50%;
@@ -187,7 +187,7 @@ section{padding:44px 0}
 .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:19px}
 .quote{
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px 22px;
-  box-shadow:0 5px 18px rgba(61,44,53,.05);text-align:center;
+  box-shadow:0 5px 18px rgba(34,51,44,.05);text-align:center;
 }
 .quote .stars{display:flex;justify-content:center;gap:3px;margin-bottom:11px}
 .quote .stars svg{width:18px;height:18px;color:var(--gold)}
@@ -196,7 +196,7 @@ section{padding:44px 0}
 
 /* ---------- CTA band ---------- */
 .cta-band{
-  background:linear-gradient(130deg,var(--pink) 0%,#ef7fa5 55%,var(--gold) 130%);
+  background:linear-gradient(130deg,var(--pink) 0%,#5f8a6d 55%,var(--gold) 130%);
   color:#fff;border-radius:26px;padding:40px 26px;text-align:center;box-shadow:var(--shadow);
 }
 .cta-band h2{font-size:clamp(1.45rem,4vw,2rem);font-weight:800;margin-bottom:7px}
@@ -208,7 +208,7 @@ section{padding:44px 0}
 footer{border-top:1px solid var(--line);padding:34px 0 96px;text-align:center;background:#fff}
 footer svg.flogo{width:62px;height:62px;margin-bottom:7px}
 footer .fname{font-size:1.2rem;font-weight:800}
-footer .fname .maia{color:var(--pink)} footer .fname .imp{color:var(--turq)}
+footer .fname .maia{color:var(--pink)} footer .fname .imp{color:var(--gold)}
 footer .ftag{color:var(--muted);font-size:.94rem}
 footer .flinks{margin-top:13px;display:flex;gap:18px;justify-content:center;font-weight:700;flex-wrap:wrap}
 footer .flinks a:hover{color:var(--pink)}
@@ -216,13 +216,13 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
 
 /* ---------- Cart drawer ---------- */
 .overlay{
-  position:fixed;inset:0;background:rgba(61,44,53,.48);z-index:90;
+  position:fixed;inset:0;background:rgba(34,51,44,.48);z-index:90;
   opacity:0;pointer-events:none;transition:opacity .25s;
 }
 .overlay.show{opacity:1;pointer-events:auto}
 .drawer{
   position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(400px,92vw);z-index:100;
-  background:#fff;box-shadow:-14px 0 40px rgba(61,44,53,.2);
+  background:#fff;box-shadow:-14px 0 40px rgba(34,51,44,.2);
   transform:translateX(-110%);transition:transform .3s ease;
   display:flex;flex-direction:column;
 }
@@ -271,7 +271,7 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
   font-size:1.02rem;font-weight:800;box-shadow:var(--shadow);transition:background .2s;
 }
 .order-btn:hover:not(:disabled){background:var(--pink-dark)}
-.order-btn:disabled{background:#e8ccd6;cursor:not-allowed;box-shadow:none}
+.order-btn:disabled{background:#cfdcc8;cursor:not-allowed;box-shadow:none}
 .order-btn svg{width:19px;height:19px}
 .continue-btn{
   width:100%;margin-top:10px;background:none;border:none;color:var(--turq);
@@ -284,7 +284,7 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
   position:fixed;bottom:24px;inset-inline:0;margin-inline:auto;width:fit-content;max-width:92vw;
   background:var(--ink);color:#fff;border-radius:999px;padding:11px 24px;font-weight:700;
   z-index:120;opacity:0;transform:translateY(16px);pointer-events:none;transition:all .3s;
-  box-shadow:0 14px 34px rgba(61,44,53,.32);text-align:center;font-size:.95rem;
+  box-shadow:0 14px 34px rgba(34,51,44,.32);text-align:center;font-size:.95rem;
 }
 .toast.show{opacity:1;transform:translateY(0)}
 
@@ -315,17 +315,28 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
   <div class="wrap header-in">
     <a class="brand" href="#" aria-label="Maia Impression — الصفحة الرئيسية">
       <svg viewBox="0 0 120 120" role="img" aria-label="شعار Maia Impression">
-        <circle cx="60" cy="60" r="56" fill="#fff5f8" stroke="#e75480" stroke-width="3"/>
-        <circle cx="60" cy="60" r="49" fill="none" stroke="#f7a8c4" stroke-width="1.6"/>
-        <path d="M60 92c-11-7.5-23-9.5-35-8V50c12-1.5 24 .5 35 8 11-7.5 23-9.5 35-8v34c-12-1.5-24 .5-35 8z" fill="#fbd3e1" stroke="#e75480" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M60 92V58" stroke="#e75480" stroke-width="3"/>
-        <path d="M60 58c0-8 0-13-1-19" stroke="#1f9d8f" stroke-width="4" stroke-linecap="round" fill="none"/>
-        <circle cx="46" cy="34" r="9" fill="#f7a8c4"/>
-        <circle cx="61" cy="26" r="11" fill="#e75480"/>
-        <circle cx="75" cy="35" r="9" fill="#2bb3a3"/>
-        <circle cx="53" cy="42" r="7" fill="#f2c14e"/>
-        <circle cx="69" cy="43" r="7" fill="#f7a8c4"/>
-        <path d="M96 78c-2.6-4.4-9.4-4.4-11 0-1.6-4.4-8.4-4.4-11 0-2 3.4.4 7 11 12 10.6-5 13-8.6 11-12z" fill="#e75480" transform="translate(4,-6) scale(.82)"/>
+        <circle cx="60" cy="60" r="56" fill="#fdfbf5" stroke="#17594f" stroke-width="3"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#b8912f" stroke-width="1.4"/>
+        <g fill="#8fae86">
+          <ellipse cx="22" cy="82" rx="7" ry="3.2" transform="rotate(-38 22 82)"/>
+          <ellipse cx="17" cy="68" rx="7" ry="3.2" transform="rotate(-62 17 68)"/>
+          <ellipse cx="17" cy="53" rx="7" ry="3.2" transform="rotate(-84 17 53)"/>
+          <ellipse cx="21" cy="39" rx="7" ry="3.2" transform="rotate(-108 21 39)"/>
+          <ellipse cx="98" cy="82" rx="7" ry="3.2" transform="rotate(38 98 82)"/>
+          <ellipse cx="103" cy="68" rx="7" ry="3.2" transform="rotate(62 103 68)"/>
+          <ellipse cx="103" cy="53" rx="7" ry="3.2" transform="rotate(84 103 53)"/>
+          <ellipse cx="99" cy="39" rx="7" ry="3.2" transform="rotate(108 99 39)"/>
+        </g>
+        <g fill="#b8912f">
+          <ellipse cx="29" cy="92" rx="6" ry="2.8" transform="rotate(-18 29 92)"/>
+          <ellipse cx="91" cy="92" rx="6" ry="2.8" transform="rotate(18 91 92)"/>
+        </g>
+        <path d="M60 24c-1.8-3-7.2-3-8.4.6-.9 2.7 1.2 5.4 8.4 9 7.2-3.6 9.3-6.3 8.4-9C67.2 21 61.8 21 60 24z" fill="#b8912f"/>
+        <text x="60" y="63" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="37" font-weight="700" fill="#124f47">M</text>
+        <text x="60" y="80" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-weight="700" letter-spacing="1" fill="#124f47">Maia</text>
+        <text x="60" y="94" text-anchor="middle" font-family="'Segoe Script','Brush Script MT',cursive" font-size="13.5" font-style="italic" fill="#b8912f">Impression</text>
+        <path d="M60 108c-5.5-3.4-11.5-4.4-17.5-3.6v-7c6-.8 12 .2 17.5 3.6 5.5-3.4 11.5-4.4 17.5-3.6v7c-6-.8-12 .2-17.5 3.6z" fill="#eef4ec" stroke="#17594f" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M60 108v-7" stroke="#17594f" stroke-width="2"/>
       </svg>
       <span>
         <span class="brand-name"><span class="maia">Maia</span> <span class="imp">Impression</span></span><br>
@@ -348,20 +359,30 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
 <!-- ===== Hero ===== -->
 <div class="hero">
   <div class="wrap">
-    <svg class="hero-logo" viewBox="0 0 120 120" role="img" aria-label="شعار Maia Impression: كتاب وردي مفتوح فوقه شجرة">
-      <circle cx="60" cy="60" r="56" fill="#ffffff" stroke="#e75480" stroke-width="3"/>
-      <circle cx="60" cy="60" r="49" fill="none" stroke="#f7a8c4" stroke-width="1.6"/>
-      <path d="M60 92c-11-7.5-23-9.5-35-8V50c12-1.5 24 .5 35 8 11-7.5 23-9.5 35-8v34c-12-1.5-24 .5-35 8z" fill="#fbd3e1" stroke="#e75480" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M60 92V58" stroke="#e75480" stroke-width="3"/>
-      <path d="M33 60c6-.7 12 .3 18 3.4M33 71c6-.7 12 .3 18 3.4M69 63.4c6-3.1 12-4.1 18-3.4M69 74.4c6-3.1 12-4.1 18-3.4" stroke="#ef7fa5" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-      <path d="M60 58c0-8 0-13-1-19" stroke="#1f9d8f" stroke-width="4" stroke-linecap="round" fill="none"/>
-      <circle cx="46" cy="34" r="9" fill="#f7a8c4"/>
-      <circle cx="61" cy="26" r="11" fill="#e75480"/>
-      <circle cx="75" cy="35" r="9" fill="#2bb3a3"/>
-      <circle cx="53" cy="42" r="7" fill="#f2c14e"/>
-      <circle cx="69" cy="43" r="7" fill="#f7a8c4"/>
-      <path d="M96 78c-2.6-4.4-9.4-4.4-11 0-1.6-4.4-8.4-4.4-11 0-2 3.4.4 7 11 12 10.6-5 13-8.6 11-12z" fill="#e75480" transform="translate(4,-6) scale(.82)"/>
-    </svg>
+    <svg class="hero-logo" viewBox="0 0 120 120" role="img" aria-label="شعار Maia Impression: حرف M أخضر بترولي مع إكليل غار وقلب ذهبي وكتاب مفتوح">
+        <circle cx="60" cy="60" r="56" fill="#fdfbf5" stroke="#17594f" stroke-width="3"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#b8912f" stroke-width="1.4"/>
+        <g fill="#8fae86">
+          <ellipse cx="22" cy="82" rx="7" ry="3.2" transform="rotate(-38 22 82)"/>
+          <ellipse cx="17" cy="68" rx="7" ry="3.2" transform="rotate(-62 17 68)"/>
+          <ellipse cx="17" cy="53" rx="7" ry="3.2" transform="rotate(-84 17 53)"/>
+          <ellipse cx="21" cy="39" rx="7" ry="3.2" transform="rotate(-108 21 39)"/>
+          <ellipse cx="98" cy="82" rx="7" ry="3.2" transform="rotate(38 98 82)"/>
+          <ellipse cx="103" cy="68" rx="7" ry="3.2" transform="rotate(62 103 68)"/>
+          <ellipse cx="103" cy="53" rx="7" ry="3.2" transform="rotate(84 103 53)"/>
+          <ellipse cx="99" cy="39" rx="7" ry="3.2" transform="rotate(108 99 39)"/>
+        </g>
+        <g fill="#b8912f">
+          <ellipse cx="29" cy="92" rx="6" ry="2.8" transform="rotate(-18 29 92)"/>
+          <ellipse cx="91" cy="92" rx="6" ry="2.8" transform="rotate(18 91 92)"/>
+        </g>
+        <path d="M60 24c-1.8-3-7.2-3-8.4.6-.9 2.7 1.2 5.4 8.4 9 7.2-3.6 9.3-6.3 8.4-9C67.2 21 61.8 21 60 24z" fill="#b8912f"/>
+        <text x="60" y="63" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="37" font-weight="700" fill="#124f47">M</text>
+        <text x="60" y="80" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-weight="700" letter-spacing="1" fill="#124f47">Maia</text>
+        <text x="60" y="94" text-anchor="middle" font-family="'Segoe Script','Brush Script MT',cursive" font-size="13.5" font-style="italic" fill="#b8912f">Impression</text>
+        <path d="M60 108c-5.5-3.4-11.5-4.4-17.5-3.6v-7c6-.8 12 .2 17.5 3.6 5.5-3.4 11.5-4.4 17.5-3.6v7c-6-.8-12 .2-17.5 3.6z" fill="#eef4ec" stroke="#17594f" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M60 108v-7" stroke="#17594f" stroke-width="2"/>
+      </svg>
     <h1>كل مناسبة تستحق <span class="accent">لمسة مميزة</span></h1>
     <p class="cats">كادرات • دفاتر • توزيعات • هدايا</p>
     <p class="values">جودة | إبداع | أسعار مناسبة</p>
@@ -515,17 +536,29 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
 <footer>
   <div class="wrap">
     <svg class="flogo" viewBox="0 0 120 120" role="img" aria-label="شعار Maia Impression">
-      <circle cx="60" cy="60" r="56" fill="#fff5f8" stroke="#e75480" stroke-width="3"/>
-      <circle cx="60" cy="60" r="49" fill="none" stroke="#f7a8c4" stroke-width="1.6"/>
-      <path d="M60 92c-11-7.5-23-9.5-35-8V50c12-1.5 24 .5 35 8 11-7.5 23-9.5 35-8v34c-12-1.5-24 .5-35 8z" fill="#fbd3e1" stroke="#e75480" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M60 92V58" stroke="#e75480" stroke-width="3"/>
-      <path d="M60 58c0-8 0-13-1-19" stroke="#1f9d8f" stroke-width="4" stroke-linecap="round" fill="none"/>
-      <circle cx="46" cy="34" r="9" fill="#f7a8c4"/>
-      <circle cx="61" cy="26" r="11" fill="#e75480"/>
-      <circle cx="75" cy="35" r="9" fill="#2bb3a3"/>
-      <circle cx="53" cy="42" r="7" fill="#f2c14e"/>
-      <circle cx="69" cy="43" r="7" fill="#f7a8c4"/>
-    </svg>
+        <circle cx="60" cy="60" r="56" fill="#fdfbf5" stroke="#17594f" stroke-width="3"/>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#b8912f" stroke-width="1.4"/>
+        <g fill="#8fae86">
+          <ellipse cx="22" cy="82" rx="7" ry="3.2" transform="rotate(-38 22 82)"/>
+          <ellipse cx="17" cy="68" rx="7" ry="3.2" transform="rotate(-62 17 68)"/>
+          <ellipse cx="17" cy="53" rx="7" ry="3.2" transform="rotate(-84 17 53)"/>
+          <ellipse cx="21" cy="39" rx="7" ry="3.2" transform="rotate(-108 21 39)"/>
+          <ellipse cx="98" cy="82" rx="7" ry="3.2" transform="rotate(38 98 82)"/>
+          <ellipse cx="103" cy="68" rx="7" ry="3.2" transform="rotate(62 103 68)"/>
+          <ellipse cx="103" cy="53" rx="7" ry="3.2" transform="rotate(84 103 53)"/>
+          <ellipse cx="99" cy="39" rx="7" ry="3.2" transform="rotate(108 99 39)"/>
+        </g>
+        <g fill="#b8912f">
+          <ellipse cx="29" cy="92" rx="6" ry="2.8" transform="rotate(-18 29 92)"/>
+          <ellipse cx="91" cy="92" rx="6" ry="2.8" transform="rotate(18 91 92)"/>
+        </g>
+        <path d="M60 24c-1.8-3-7.2-3-8.4.6-.9 2.7 1.2 5.4 8.4 9 7.2-3.6 9.3-6.3 8.4-9C67.2 21 61.8 21 60 24z" fill="#b8912f"/>
+        <text x="60" y="63" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="37" font-weight="700" fill="#124f47">M</text>
+        <text x="60" y="80" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="16.5" font-weight="700" letter-spacing="1" fill="#124f47">Maia</text>
+        <text x="60" y="94" text-anchor="middle" font-family="'Segoe Script','Brush Script MT',cursive" font-size="13.5" font-style="italic" fill="#b8912f">Impression</text>
+        <path d="M60 108c-5.5-3.4-11.5-4.4-17.5-3.6v-7c6-.8 12 .2 17.5 3.6 5.5-3.4 11.5-4.4 17.5-3.6v7c-6-.8-12 .2-17.5 3.6z" fill="#eef4ec" stroke="#17594f" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M60 108v-7" stroke="#17594f" stroke-width="2"/>
+      </svg>
     <div class="fname"><span class="maia">Maia</span> <span class="imp">Impression</span></div>
     <p class="ftag">كل مناسبة تستحق لمسة مميزة — كادرات • دفاتر • توزيعات • هدايا</p>
     <div class="flinks">
@@ -590,7 +623,7 @@ footer .copy{margin-top:17px;color:var(--muted);font-size:.85rem}
     gift: icon('<rect x="11" y="26" width="42" height="12" rx="2" fill="rgba(255,255,255,.22)"/><path d="M15 38v17a2 2 0 0 0 2 2h30a2 2 0 0 0 2-2V38M32 26v31"/><path d="M32 26c-8 0-13-3-13-8 0-4.4 4-7 7.6-5.4C30.6 14.4 32 20 32 26zm0 0c8 0 13-3 13-8 0-4.4-4-7-7.6-5.4C33.4 14.4 32 20 32 26z"/>'),
     plaque: icon('<path d="M32 7v8"/><circle cx="32" cy="18" r="3.4"/><rect x="14" y="22" width="36" height="34" rx="5" fill="rgba(255,255,255,.22)"/><path d="M22 34h20M22 42h20M26 50h12"/>'),
     party: icon('<path d="M14 54L26 18l10 10L22 56z" fill="rgba(255,255,255,.22)"/><path d="M26 18c-2-6 2-11 8-11 1 5-2 10-8 11zM38 14c4-4 10-3 12 2-4 3-9 2-12-2z"/><circle cx="48" cy="34" r="2.4" fill="#ffffff" stroke="none"/><circle cx="42" cy="45" r="2.4" fill="#ffffff" stroke="none"/><circle cx="53" cy="47" r="2.4" fill="#ffffff" stroke="none"/>'),
-    fridge: icon('<rect x="18" y="6" width="28" height="52" rx="4" fill="rgba(255,255,255,.22)"/><path d="M18 24h28M41 13v6M41 30v7"/><rect x="24" y="31" width="11" height="14" rx="2" fill="#ffffff" stroke="none" opacity=".9"/><path d="M27 36h5M27 40h5" stroke="#e75480" stroke-width="2.2"/>'),
+    fridge: icon('<rect x="18" y="6" width="28" height="52" rx="4" fill="rgba(255,255,255,.22)"/><path d="M18 24h28M41 13v6M41 30v7"/><rect x="24" y="31" width="11" height="14" rx="2" fill="#ffffff" stroke="none" opacity=".9"/><path d="M27 36h5M27 40h5" stroke="#17594f" stroke-width="2.2"/>'),
     pouch: icon('<path d="M14 24a6 6 0 0 1 6-6h24a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z" fill="rgba(255,255,255,.22)"/><path d="M14 32h36M28 32v6h8v-6"/><path d="M24 18l4-9M40 18l-4-9"/>'),
     chart: icon('<rect x="12" y="9" width="40" height="46" rx="4" fill="rgba(255,255,255,.22)"/><path d="M12 21h40M25 21v34M39 21v34M12 34h40M12 45h40"/><path d="M27 6v6M37 6v6"/>'),
     cards: icon('<rect x="9" y="20" width="34" height="32" rx="4" fill="rgba(255,255,255,.22)" transform="rotate(-7 26 36)"/><rect x="23" y="12" width="34" height="32" rx="4" fill="rgba(255,255,255,.32)" transform="rotate(6 40 28)"/><path d="M33 25h14M33 32h10"/>'),
